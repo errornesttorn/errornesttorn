@@ -1,3 +1,5 @@
-[Girls' Last Tour](https://girls-last-tour.com/)  
-[Hole Digging Club](https://holedigging.club/)  
-[¿Quien es Tsukumizu?](https://youtu.be/JwpDL9l8zyc)
+[Girls' Last Tour](https://girls-last-tour.com/) - A manga/anime series about two girls travelling through a post-apocalyptic brutalist megastructure city in search of food and meaning. It depicts casual slice-of-life adventures of the girls while exploring themes of decay and death on the meta level.  
+[Ljot Swanhild](https://www.youtube.com/@LjotSwanhild) - A YouTuber/creator and main character in her universe. Her videos depict surreal adventures of Ljot and her friends with themes of rejecting consumerism
+and appreciating human experiences. Ljot is also an industrial electronic musical artist and creates most out the music in her videos.  
+[Linux Mint](https://linuxmint.com/) - An operating system built on the Linux Kernel. It strikes a balance between elegance and practicality, simplicity and customizability, stability and power. A great option with near-perfect defaults, fitting almost all computer users from grandmas to developers.  
+[Yeat - 2093](https://www.youtube.com/watch?v=mJgpzJpodk8&list=OLAK5uy_ngzUz3JN2fphzoCzvULun95DH5lG647f4) - An experimental electro-industrial rap album by Yeat. It consists of heavy, trippy, futuristic instrumentals with Yeat's vocals telling stories of struggles with self-control, addiction, shame, and power in a dystopian society.  

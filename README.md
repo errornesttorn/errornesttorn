@@ -1,3 +1,4 @@
+### Things I like
 [Girls' Last Tour](https://anikai.to/watch/girls-last-tour-y4pq#ep=1) - A manga/anime series about two girls travelling through a post-apocalyptic brutalist megastructure city in search of food and meaning. It depicts casual slice-of-life adventures of the girls while exploring themes of decay and death on the meta level.  
 [Ljot Swanhild](https://www.youtube.com/@LjotSwanhild) - A YouTuber/creator and main character in her universe. Her videos depict surreal adventures of Ljot and her friends with themes of rejecting consumerism
 and appreciating human experiences. Ljot is also an industrial electronic musical artist and creates most out the music in her videos.  
